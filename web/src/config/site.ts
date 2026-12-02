@@ -11,8 +11,8 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    vouch: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    vouch: "0x371f90c68062de93Cc75aaa0191ff8222Dc02d0F" as `0x${string}` | "",
+    feeVault: "0x7f2B14f0ab880AFb14fC3e2eA872Ce17aBF83d0A" as `0x${string}` | "",
     /** The $VOUCH token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },

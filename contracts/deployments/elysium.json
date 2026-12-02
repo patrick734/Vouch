@@ -1,0 +1,9 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15428191,
+  "owner": "0x4C1F76EF62670fC283076fF4E167A3Ca2F01e9A7",
+  "treasury": "0x4C1F76EF62670fC283076fF4E167A3Ca2F01e9A7",
+  "VouchFeeVault": "0x7f2B14f0ab880AFb14fC3e2eA872Ce17aBF83d0A",
+  "Vouch": "0x371f90c68062de93Cc75aaa0191ff8222Dc02d0F",
+  "reviewFee": "2000000000000000"
+}
