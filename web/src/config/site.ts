@@ -14,7 +14,7 @@ export const SITE = {
     vouch: "0x371f90c68062de93Cc75aaa0191ff8222Dc02d0F" as `0x${string}` | "",
     feeVault: "0x7f2B14f0ab880AFb14fC3e2eA872Ce17aBF83d0A" as `0x${string}` | "",
     /** The $VOUCH token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x95ba88440b0296926d494d270f45cbe2957bdcd2" as `0x${string}` | "",
   },
 
   /** ElyNames on Elysium, for showing names next to wallets. */
